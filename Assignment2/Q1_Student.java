@@ -15,10 +15,12 @@ class Student {
 public class Q1_Student {
     public static void main(String[] args) {
         Student s1 = new Student();
-
-        s1.name = "Dhruv";
-        s1.rollNo = 19;
-        s1.marks = 89.5;
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter roll numbre : ");
+        s1.rollNo = sc.nextInt();
+        System.out.println("Enter name : ");
+        s1.rollNo = sc.nextInt();
+        
 
         s1.display();
     }
